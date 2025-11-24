@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>TITAN</title>
+    <link rel="stylesheet" href="./titan.png">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    
+    <style>
+ * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            
+        }
+        .sss{
+          font-family: "Poppins",sans-serif;
+          font-weight: 100;
+        
+        }
+        .ccc{
+          position:fixed;
+          right: 0px;
+          bottom:360px;
+        }
+        .poi{
+          height: 150px;
+          display:flex;
+          padding-left: 300px;
+          gap:200px;
+          background-color: #fafafa; ;
+        }
+       .q{
+           font-size: 80%;
+           height: 25px;
+           background-color : black ;
+           color:white;
+           padding-top: 10px;
+           font-family: "Poppins",sans-serif;
+            font-size: 15px;
+           animation: sai infinite linear 15s ;
+           display: flex;
+           align-items: center;
+           
+       }
+       @keyframes sai{
+           to{transform:translateX(-100%);}
+       }
+       .bcd{
+           background-color: white;
+           
+          display: flex;
+          justify-content: space-around;
+           width:100%;
+       }
+       input{
+           margin-top: 10px;
+           height: 35px;
+            width: 800px;
+       }
+       .abc{
+        display: flex;
+          justify-content: space-around;
+         
+       }
+       .efg{
+            display: flex;
+            justify-content: space-evenly;
+            font-family: "Poppins",sans-serif;
+            font-size: .875rem;
+       }
+       .ghi{
+        font-family: "Poppins",sans-serif;
+           color: black;
+          margin-left: 600px;
+       }
+       .pp{
+           display: flex;
+           justify-content: space-evenly;
+           font-weight: bold 200%;
+           text-transform: capitalize;
+           font-family: "Poppins",sans-serif;
+
+       }
+       .love{
+        height: 25px;
+           width: 25px;
+
+       }
+       .sai{
+           display: flex;
+           width: 100%;
+           overflow: hidden;
+           gap:20px;
+           
+       }
+       .lsai{
+           padding-left: 600px;
+       }
+       .saik{
+           width: 80%;
+           margin-left:100px;
+       }
+       .ram{
+           height: 200px;
+           width: 100%;
+           display: flex;
+           justify-content: space-between;
+           padding-left: 100px;
+           overflow: hidden;
+       }
+       .den{
+           padding-left: 250px;
+          
+           font-family: "Poppins",sans-serif;
+          font-weight: 100;
+        
+         
+       }
+       .images2{
+          height: 600px;
+           width: 100%;
+           overflow: hidden;
+           display: flex;
+           gap:20px;
+        }
+       .we{
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          
+          font-weight: 30%;
+          padding-left: 600px;
+       }
+       .water{
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      
+           font-weight: 30%;
+           padding-left: 500px;
+       }
+
+       .hat{
+           display: flex;
+           margin-left: 10px;
+           gap:50px;
+           background: skyblue;
+           
+       }
+       .deep{
+           font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+           padding-left: 500px;
+           font-weight: 30%;
+       }
+       .ear{
+           width: 400px;
+       }
+       .eye{
+        width: 400px;
+       }
+       .images2{
+           display: flex;
+       }
+       .axe{
+           position: fixed;
+           top:200px;
+           left:1000px;
+       }
+
+       .ice{
+         display: flex;
+         height: 400px;
+         width: 400px;
+       }
+       .savee{
+      
+        font-family: "Poppins",sans-serif;
+          font-weight: 100;
+          padding-left: 600px;
+          text-transform: uppercase;
+    font-weight: normal;
+       }
+       .ni{
+        width:100%;
+        overflow: hidden;
+       
+       }
+  
+
+       :root{
+    --bg:#0f1113;       
+    --card:#0f1113;
+    --muted:#b8b8bb;     
+    --muted-2:#8f9295;   
+    --accent:#f5a623;    
+    --gap:28px;
+    --max-width:1200px;
+  }
+
+ 
+   footer{
+    font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Arial;
+   }
+ 
+  .site-footer{
+    background:linear-gradient(180deg, rgba(10,11,12,0.98), rgba(14,15,16,1));
+    color:var(--muted);
+    padding:48px 20px 32px;
+  }
+  .footer-inner{
+    max-width:var(--max-width);
+    margin:0 auto;
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:var(--gap);
+    align-items:start;
+  }
+
+  .footer-col h4{
+    margin:0 0 12px;
+    color:#fff;
+    font-weight:600;
+    letter-spacing:0.6px;
+    font-size:14px;
+  }
+  .footer-col ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+  }
+  .footer-col li{
+    margin:8px 0;
+    font-size:13px;
+    color:var(--muted-2);
+  }
+  .footer-col a{
+    color:inherit;
+    text-decoration:none;
+  }
+  .footer-col li a:hover{ text-decoration:underline; color: #fff; }
+
+
+  .download-col .badges{
+    display:flex;
+    gap:12px;
+    margin:8px 0 18px;
+    flex-wrap:wrap;
+  }
+  
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 12px;
+    background:rgba(255,255,255,0.03);
+    border-radius:8px;
+    font-size:13px;
+    color:var(--muted);
+    min-width:120px;
+  }
+  .badge svg{ width:20px; height:20px; opacity:0.95; }
+
+  .socials{
+    display:flex;
+    gap:10px;
+    margin:14px 0;
+  }
+  .socials a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:36px; height:36px;
+    background:rgba(255,255,255,0.03);
+    border-radius:8px;
+    color:var(--muted);
+    text-decoration:none;
+    font-size:16px;
+  }
+  
+ 
+  .payments{
+    display:flex;
+    gap:12px;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-top:18px;
+  }
+  .payments .pay{
+    display:inline-block;
+    padding:6px 8px;
+    background:rgba(255,255,255,0.02);
+    border-radius:6px;
+    font-size:12px;
+    color:var(--muted-2);
+  }
+
+ 
+  .footer-bottom{
+    max-width:var(--max-width);
+    margin:22px auto 0;
+    padding-top:18px;
+    border-top:1px solid rgba(255,255,255,0.03);
+    display:flex;
+    gap:12px;
+    align-items:center;
+    justify-content:space-between;
+    color:var(--muted-2);
+    font-size:12px;
+  }
+  .footer-bottom .left{ display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+
+ 
+  .chat-button{
+    position:fixed;
+    right:18px;
+    bottom:18px;
+    background:var(--accent);
+    color:#111;
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 8px 30px rgba(245,166,35,0.18);
+    font-weight:700;
+    text-decoration:none;
+    z-index:2000;
+  }
+
+  
+  @media (max-width:980px){
+    .footer-inner{ grid-template-columns:repeat(2,1fr); }
+    .download-col{ order:4; }
+  }
+  @media (max-width:560px){
+    .footer-inner{ grid-template-columns:1fr; }
+    .footer-bottom{ flex-direction:column; align-items:flex-start; gap:8px; }
+    .chat-button{ left:12px; bottom:12px; width:50px; height:50px; }
+  }
+
+  
+
+
+
+
+  .login-section {
+        text-align: center;
+        padding: 80px 20px;
+        background: #fefaf6;
+    }
+
+    .login-section h2 {
+        font-size: 22px;
+        font-weight: 500;
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+        color: #333;
+    }
+
+    .login-btn {
+        display: inline-block;
+        background: #d9a033; 
+        color: #000;
+        padding: 15px 40px;
+        font-size: 16px;
+        text-decoration: none;
+        border-radius: 2px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .login-btn:hover {
+        background: #c28725;
+        color: #fff;
+    }
+
+    .create-account {
+        display: block;
+        text-decoration: underline;
+        color: #000;
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .header-fixed {
+      position: sticky;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      z-index: 9999;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+ 
+    .top-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 12px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+  
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 140px;
+    }
+    .logo .mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      background: #111;
+      color: #fff;
+    }
+    .logo .brand {
+      font-size: 18px;
+      letter-spacing: 0.6px;
+    }
+    
+  
+    .search-wrap {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    .search {
+      width: 100%;
+      max-width: 740px;
+      display: flex;
+      align-items: center;
+      background: #f6f6f6;
+      border: 1px solid #e6e6e6;
+      padding: 10px 12px;
+      height: 40px;
+    }
+    .search input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      font-size: 15px;
+      outline: none;
+      padding-left: 8px;
+    }
+    .search .mic {
+      width: 20px;
+      height: 20px;
+      opacity: .6;
+    }
+   
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-width: 180px;
+      justify-content: flex-end;
+    }
+    .action-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 12px;
+      color: #666;
+      text-decoration: none;
+    }
+    .action-item svg { width: 20px; height: 20px; opacity: .85; }
+    
+   
+    .menu-row {
+      border-top: 1px solid #f0f0f0;
+      background: #fff;
+    }
+    .menu {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-family: "Poppins",sans-serif;
+      font-size: 14px;
+    }
+    .menu a {
+      color: #333;
+      text-decoration: none;
+      padding: 6px 0;
+      letter-spacing: .4px;
+    }
+    .menu a:hover {
+      color: #000;
+      border-bottom: 2px solid #111;
+    }
+    
+   
+    .page-content {
+      padding-top: 120px; 
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    
+    /* Responsive */
+    @media (max-width: 880px) {
+      .top-row { padding: 10px 14px; gap: 12px; }
+      .logo .brand { display: none; }
+      .search { max-width: 360px; }
+      .actions { min-width: 120px; gap: 10px; }
+      .menu { overflow-x: auto; gap: 18px; padding: 8px 14px; }
+    }
+    @media (max-width: 520px) {
+      .search { display: none; } 
+      .top-row { justify-content: space-between; }
+      .menu { gap: 14px; font-size: 13px; }
+      .page-content { padding-top: 110px; }
+    }
+    </style>
+</head>
+
+<body>
+    
+  <p class="q">  Get 10% Cashback on Minimum transaction value of ₹999 on your payment via MobiKwik UPI. T&C Apply*.  Get 15% Cashback on Minimum transaction value of ₹1499 on your payment via MobiKwik UPI. T&C Apply*. </p> 
+    
+   <header class="header-fixed" role="banner">
+     
+      <div class="top-row">
+        <div class="logo" aria-label="Titan brand">
+    
+          <div class="brand"><img src="https://www.titan.co.in/on/demandware.static/Sites-Titan-Site/-/default/dw3486fc91/images/header/titan-logo.svg" alt=""></div>
+        </div>
+    
+        <div class="search-wrap" aria-hidden="false">
+          <div class="search" role="search" aria-label="Search products">
+           
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 21l-4.35-4.35" stroke="#666" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="11" cy="11" r="6" stroke="#666" stroke-width="2" fill="none"/>
+            </svg>
+            <input type="search" placeholder="Search automatic" aria-label="Search" />
+         
+        <svg class="mic" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3z" stroke="#666" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M19 11v1a7 7 0 0 1-14 0v-1" stroke="#666" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 21v-3" stroke="#666" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+      
+          <nav class="actions" aria-label="Account actions">
+            <a class="action-item" href="#account" title="Account">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20a8 8 0 0 1 16 0" stroke="#666" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Account</span>
+            </a>
+            <a class="action-item" href="#wishlist" title="Wishlist">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.8 7.2a5 5 0 0 0-7.07 0L12 8.93 10.27 7.2a5 5 0 1 0-7.07 7.07L12 22.07l8.8-7.8a5 5 0 0 0 0-7.07z" stroke="#666" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Wishlist</span>
+            </a>
+            <a class="action-item" href="#cart" title="Cart">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12L6 6z" stroke="#666" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1" fill="#666"/><circle cx="18" cy="20" r="1" fill="#666"/></svg>
+              <span>Cart</span>
+            </a>
+          </nav>
+        </div>
+      
+      
+        <div class="menu-row">
+          <nav class="menu" aria-label="Main menu">
+            <a href="#men">MEN</a>
+            <a href="#women">WOMEN</a>
+            <a href="#smart-watches">SMART WATCHES</a>
+            <a href="#premium">PREMIUM WATCHES</a>
+            <a href="#watches">WATCHES</a>
+            <a href="#international">INTERNATIONAL BRANDS</a>
+            <a href="#gifting">GIFTING</a>
+            <a href="#sale">SALE</a>
+            <a href="#watch-service">WATCH SERVICE</a>
+            <a href="#more">MORE</a>
+          </nav>
+        </div>
+      </header>  
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="ccc"><img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw0726be55/images/login/signup-widget-bg-d.svg" alt=""></div>
+
+
+
+            
+        <p class="ghi"> <img src="https://www.titan.co.in/on/demandware.static/Sites-Titan-Site/-/default/dwfc4622c8/images/location-capture-icon.svg" alt="">
+            check availability by location</p>
+        <br>
+     <img class="ni" src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw9562ddec/images/homepage/All_Banners/Raga_Glimmers_D.jpg" alt="">
+     <br>
+     <br>
+       <div class="pp">
+                      <ul>STELLAR</ul>
+                      <ul>RAGA GLIMMERS</ul>
+                      <ul>ZOOPS</ul>
+                      <ul>NEW ARRIVALS</ul>
+                      <ul>BEST SELLARS</ul>
+                      <ul>WORK WEAR </ul>
+                      <ul>INTERNATIONAL</ul>
+                      <ul>SMART</ul><ul>CLOCKS</ul>
+       </div>
+       <br>
+       
+
+  <div class="sai">
+       <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw203d37b3/images/TrendingFinal_Men_D.jpg" alt="" width="700px">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwf025325b/images/TrendingFinal_Women_M.jpg" alt="" width="700px">
+        </div>
+        <br>
+
+        <h1 class="savee">TITAN STUDIO</h1>
+        
+<br>
+
+        <img class="saik" src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw7a2fa7a8/images/homepage/All_Banners/Mobikwik_Aug_BAU_d.jpg" alt="">
+        <h1 class="den">THE BEST WAY TO BUY THE PRODUCTS YOU LOVE </h1>
+        <br>
+        <br>
+        <div class="ram">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwc8887c27/images/sale_.jpg" alt="">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw0c68edb6/images/men_.jpg" alt="">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwb8df3006/images/women.jpg" alt="">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwc6fe5bf9/images/Mag_category.jpg" alt="">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw1d15f863/images/Bestseller_thumb.jpg" alt="">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw73a3bc3e/images/clock.jpg" alt="">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw43a80cbb/images/kids.jpg" alt="">
+        </div>
+        <br>
+        <h1 class="savee">TESTIMONIALS</h1>
+        <br>
+        <div class="hat">
+            <img src="https://www.titan.co.in/on/demandware.static/Sites-Titan-Site/-/default/dwecd9b636/images/testimonials-quotes-img.svg" alt="">
+            <h4 class="ear">
+                    I am very happy for solved my problem, my problem is to much hard but your technician is very supportive and very carefully and easily solved the problem, thanks a lot for good service. Happy Sunday... Have a good day Thanks and regards Mr. Rahul Das.
+            </h4>
+            <br>
+            <img src="https://www.titan.co.in/on/demandware.static/Sites-Titan-Site/-/default/dwecd9b636/images/testimonials-quotes-img.svg" alt="">
+        <h4 class="eye">
+            
+        Dear Titan Team, I just wanted to take a moment to appreciate the excellent service/product you provide. The quality and dedication you put into your work truly stand out. I've had a great experience with, and I highly recommend your brand to others. Keep up the great work! Best regards, [Anchal cheetty]
+        </h4>
+        </div>
+        <h1 class="savee">NEW ARRIVALS</h1>
+        <br>
+        <div class="images2">
+        <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwc6867e46/images/NA_Zoop_D.jpg" alt="">
+        <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwe4480ac1/images/homepage/All_Banners/Glimmers_newarrival_d.jpg" alt="">
+        <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw049755d0/images/homepage/All_Banners/Stellar_3_NA_D.jpg" alt="">
+        
+    </div>
+    <br>
+    <br>
+    <br>
+
+    <h1 class="savee" >COLLECTIONS</h1>
+    <br>
+    <br>
+    <div>
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw769f6587/images/homepage/All_Banners/glimmers_COLLECTION_updated_d.jpg" alt="">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw3132ef50/images/homepage/All_Banners/edge_COLLECTION_Updated_Sep_d.jpg" alt="">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw23a95e14/images/homepage/All_Banners/memoir_COLLECTION_Updated_Sep_d.jpg" alt="">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw700c35cf/images/homepage/All_Banners/stellar_COLLECTION_d.jpg" alt="">
+
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw1af669ec/images/homepage/All_Banners/cocktails_COLLECTION_Updated_Sep_d.jpg" alt="">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw3944b27e/images/homepage/All_Banners/automatics_COLLECTION_Updated_Sep_d.jpg" alt="">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwdedc4e73/images/homepage/All_Banners/silvers_COLLECTION_Updated_Sep_d.jpg" alt="">
+        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwb26d6ddb/images/homepage/All_Banners/women_COLLECTION_Updated_Sep_d.jpg" alt="">
+    </div>
+    <br>
+    <br>
+    <h1 class="savee">MOVEMENT IN TIME</h1>
+     <br>
+     <div>
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwef7ff51b/images/homepage/movement_automatic_updated_Sep_d.jpg" alt="">
+         <div class="sss">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw5a834c27/images/homepage/movement_mechanical_updated_Sep_d.jpg" alt="">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwca2d31d0/images/homepage/movement_chronograph_updated_Sep_d.jpg" alt="">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw8040bb3a/images/homepage/movement_quartz_updated_Sep_d.jpg" alt="">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw0b9f18bc/images/homepage/movement_smart_updated_Sep_d.jpg" alt="">
+         </div>
+     </div>
+     <br>
+     <br>
+     <br>
+     <h1 class="savee" >SHOP BY BRANDS</h1>
+     <br>
+     <br>
+     <div class="ice">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw83e2e00b/images/homepage/Brands/titan_Sep_d.jpg" alt="">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwd1e4c3c2/images/homepage/Brands/ft_Sep_d.jpg" alt="">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwbff2ef9f/images/homepage/Brands/sonata_Sep_d.jpg" alt="">
+         <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw9b44bd12/images/homepage/Brands/tommy_Sep_d.jpg" alt="">
+     </div>
+     
+<div class="poi">
+  <div>
+  <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwc17b5cd2/images/homepage/Gurantee.svg" alt="">
+  <h3 class="sss" >100% ORIGINAL</h3>
+</div>
+<div>
+    <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw0987d956/images/homepage/Return.svg" alt="">
+    <h3 class="sss" >7 DAY RETURN</h3>
+  </div>
+  <div>
+      <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw824f2669/images/homepage/Shipping.svg" alt="">
+      <h3 class="sss" >FREE SHIPPING </h3>
+    </div>
+
+
+</div>
+
+
+
+
+
+    
+
+
+
+<div class="login-section">
+    <h2 >LOGIN FOR THE BEST EXPERIENCE</h2>
+
+    <a href="#" class="login-btn">LOGIN NOW</a>
+    <a href="#" class="create-account">Create An Account</a>
+</div>
+
+
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <footer class="site-footer" role="contentinfo" aria-label="Site footer">
+                <div class="footer-inner">
+                  <!-- Collections -->
+                  <div class="footer-col">
+                    <h4>COLLECTIONS</h4>
+                    <ul>
+                      <li><a href="#">Titan Automatics</a></li>
+                      <li><a href="#">Police Batman</a></li>
+                      <li><a href="#">Stellar</a></li>
+                      <li><a href="#">Raga Power Pearls</a></li>
+                      <li><a href="#">Nebula Jewels</a></li>
+                      <li><a href="#">Grandmaster</a></li>
+                      <li><a href="#">Maritime</a></li>
+                    </ul>
+                  </div>
+              
+                  <!-- Customer Service -->
+                  <div class="footer-col">
+                    <h4>CUSTOMER SERVICE</h4>
+                    <ul>
+                      <li><a href="#">Payment Options</a></li>
+                      <li><a href="#">Track Order</a></li>
+                      <li><a href="#">Encircle Program</a></li>
+                      <li><a href="#">Find Titan World Stores</a></li>
+                      <li><a href="#">Help & Contact</a></li>
+                      <li><a href="#">FAQs</a></li>
+                    </ul>
+                  </div>
+              
+                  <!-- Contact / About -->
+                  <div class="footer-col">
+                    <h4>CONTACT US</h4>
+                    <ul>
+                      <li>1800-266-0123</li>
+                      <li><a href="mailto:customercare@titan.co.in">customercare@titan.co.in</a></li>
+                    </ul>
+              
+                    <h4 style="margin-top:18px">ABOUT TITAN</h4>
+                    <ul>
+                      <li><a href="#">Brand Protection</a></li>
+                      <li><a href="#">Corporate</a></li>
+                      <li><a href="#">Careers</a></li>
+                      <li><a href="#">Blog</a></li>
+                    </ul>
+                  </div>
+              
+                  <!-- Download + social + payments -->
+                  <div class="footer-col download-col">
+                    <h4>Download Titan World App</h4>
+              
+                    <div class="badges" aria-hidden="true">
+                      <!-- App Store badge (placeholder SVG) -->
+                      <div class="badge" title="App Store">
+                        <!-- <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect width="24" height="24" rx="3"/></svg> -->
+                        <img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw435df752/images/footer/Group%2015609.png" alt="" style="cursor: pointer">
+                      </div>
+              
+                      <!-- Google Play badge -->
+                      <div class="badge" title="Google Play">
+                        <!-- <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect width="24" height="24" rx="3"/></svg> -->
+                        <img   src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwac46a6ed/images/footer/Group%2015610@2x.png" alt=""width="120px" height="40px" style="cursor: pointer">
+                      </div>
+                    </div>
+              
+                    <div class="socials" aria-label="Follow us">
+                      <a href="#" aria-label="Facebook"><img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw1803b970/images/footer/facebook.svg" alt="" style="border-radius:8px"></a>
+                      <a href="#" aria-label="Instagram"><img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw3c0d8bc6/images/footer/instagram.svg" alt=""></a>
+                      <a href="#" aria-label="X / Twitter"><img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dw812cf34d/images/footer/Footer-Twitter_White%20%281%29.svg" alt=""></a>
+                      <a href="#" aria-label="YouTube"><img src="https://www.titan.co.in/on/demandware.static/-/Library-Sites-TitanSharedLibrary/default/dwd1278123/images/footer/youtube.svg" alt=""></a>
+                    </div>
+              
+                    <div class="payments" aria-hidden="true">
+                      <div class="pay">Visa</div>
+                      <div class="pay">Mastercard</div>
+                      <div class="pay">PayPal</div>
+                      <div class="pay">Rupay</div>
+                      <div class="pay">Amex</div>
+                    </div>
+                  </div>
+                </div>
+              
+                <!-- bottom meta -->
+                <div class="footer-bottom">
+                  <div class="left">
+                    <div>© 2025 Titan Company Limited. All Rights Reserved.</div>
+                    <div>|</div>
+                    <div><a href="#" style="color:var(--muted); text-decoration:none">Terms & Conditions</a></div>
+                    <div>|</div>
+                    <div><a href="#" style="color:var(--muted); text-decoration:none">Privacy Policy</a></div>
+                  </div>
+              
+                  <div class="right" style="color:var(--muted-2); font-size:13px;">
+                    Operating hours: 10:00AM — 10:00PM, Mon — Sun
+                  </div>
+                </div>
+              
+                <!-- floating chat/help button -->
+                <a class="chat-button" href="#" title="Chat with us" aria-label="Chat with us"><i class="bi bi-chat-left-dots-fill"></i></a>
+              </footer>
+              
+             
+
+     
+</body>
+</html>
